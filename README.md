@@ -1,5 +1,5 @@
-# Doktar_ML_Case_Study
-Doktar ML Case Study
+# ML_Case_Study
+ML Case Study
 
 Training Linear Regression and Neural Network models, 
 and testing each with evaluation metrics including 
