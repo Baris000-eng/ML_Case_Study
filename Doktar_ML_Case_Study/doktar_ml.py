@@ -31,7 +31,7 @@ mapped_raw_rgb_image = map_int16_to_int8(raw_rgb_image)
 X_train, X_test, y_train, y_test = train_test_split(mapped_raw_rgb_image, true_color_rgb_image, test_size=0.25, random_state=43)
 
 # Define the number of bootstrap samples
-n_bootstrap_samples = 3
+n_bootstrap_samples = 30
 
 # Lists to store predictions from each bootstrap sample
 linear_predictions = [] #########list for storing the linear regression predictions
